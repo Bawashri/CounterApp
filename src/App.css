@@ -1,0 +1,73 @@
+.container {
+  background-color: whitesmoke;
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  border: solid 1.5px gray;
+  box-shadow: 2px 2px 15px grey;
+  width: 500px;
+  height: 300px;
+  margin: auto;
+  margin-top: 200px;
+} 
+
+h1 {
+  color: #333;
+} 
+
+.count {
+  padding: 15px 40px;
+  border-radius: 10px;
+  font-size: 28px;
+  color: white;
+   min-width: 100px; 
+  text-align: center;
+   transition: background-color 0.3s; 
+}
+
+.positive {
+  background-color: green;
+}
+
+.negative {
+  background-color: red;
+}
+
+.neutral {
+  background-color: gray;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex; 
+   gap: 10px; 
+}
+
+.btn {
+  color: white;
+  padding: 10px 20px;
+  border: none; 
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.decrement {
+  background-color: red;
+}
+
+.reset {
+  background-color: gray;
+}
+
+.increment {
+  background-color: green;
+}
+
+.btn:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
