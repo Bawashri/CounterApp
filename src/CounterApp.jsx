@@ -6,7 +6,7 @@ function CounterApp() {
 
     const colorClass = count > 0 ? "positive" : count < 0? "negative" : "neutral";
   return (
-    <div >
+    <div>
      <div className='container'>
       <h1>Counter App</h1>
 
